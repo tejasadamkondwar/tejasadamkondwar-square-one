@@ -1,20 +1,9 @@
 """
-IITG.AI | Square One | Task 2: Chess Bot — Iteration 4: bot(4).py
-
-Improvements over bot(3).py:
-    1. Lightweight Static Exchange Evaluation (SEE) heuristic for capture ordering
-       and pruning obviously losing captures in Quiescence Search
-    2. King Attack Zone safety term (counts enemy attackers near the king in MG,
-       weighted by attacker type and scaled by game phase)
-    3. History-adjusted Late Move Reductions (LMR) — reduce less on strong history moves
-    4. Optimized single-pass move scoring (avoids duplicate capture/piece lookups)
-    5. Refined endgame evaluation: stronger passed-pawn scaling & bishop-pair synergy
-    6. Tight 0.84 s/move safety deadline (0.16 s buffer below the 1.0 s hard limit)
+IITG.AI | Square One | Task 2: Chess Bot
 
 Rules Compliance:
     - Uses ONLY python-chess and Python stdlib.
     - NO external engines, opening books, tablebases, position-keyed tables, pickle, or network.
-    - Note: Rename bot(4).py -> bot.py inside task2/ before final submission.
 """
 import time
 import random
